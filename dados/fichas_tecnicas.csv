@@ -1,0 +1,41 @@
+﻿codigo_produto,codigo_insumo,quantidade_por_lote,unidade,produto_produto,produto_insumo,origem_dados
+PRD041,PRD001,6.0,kg,Pão francês,Farinha de trigo,SIMULACAO
+PRD041,PRD005,0.12,kg,Pão francês,Fermento biológico,SIMULACAO
+PRD041,PRD024,0.12,kg,Pão francês,Sal refinado,SIMULACAO
+PRD041,PRD025,0.1,L,Pão francês,Óleo vegetal,SIMULACAO
+PRD042,PRD001,3.0,kg,Pão de queijo,Farinha de trigo,SIMULACAO
+PRD042,PRD012,1.5,kg,Pão de queijo,Queijo mussarela,SIMULACAO
+PRD042,PRD009,20.0,unidade,Pão de queijo,Ovos,SIMULACAO
+PRD042,PRD005,0.1,kg,Pão de queijo,Fermento biológico,SIMULACAO
+PRD043,PRD001,4.0,kg,Pão de forma,Farinha de trigo,SIMULACAO
+PRD043,PRD007,2.0,L,Pão de forma,Leite integral,SIMULACAO
+PRD043,PRD009,20.0,unidade,Pão de forma,Ovos,SIMULACAO
+PRD043,PRD005,0.1,kg,Pão de forma,Fermento biológico,SIMULACAO
+PRD044,PRD001,2.0,kg,Bolo de chocolate,Farinha de trigo,SIMULACAO
+PRD044,PRD003,1.5,kg,Bolo de chocolate,Açúcar refinado,SIMULACAO
+PRD044,PRD017,0.8,kg,Bolo de chocolate,Chocolate em pó,SIMULACAO
+PRD044,PRD009,15.0,unidade,Bolo de chocolate,Ovos,SIMULACAO
+PRD044,PRD007,1.0,L,Bolo de chocolate,Leite integral,SIMULACAO
+PRD045,PRD001,2.0,kg,Bolo de cenoura,Farinha de trigo,SIMULACAO
+PRD045,PRD003,1.2,kg,Bolo de cenoura,Açúcar refinado,SIMULACAO
+PRD045,PRD009,15.0,unidade,Bolo de cenoura,Ovos,SIMULACAO
+PRD045,PRD034,1.5,kg,Bolo de cenoura,Batata,SIMULACAO
+PRD046,PRD001,2.5,kg,Sonho,Farinha de trigo,SIMULACAO
+PRD046,PRD003,0.5,kg,Sonho,Açúcar refinado,SIMULACAO
+PRD046,PRD007,1.0,L,Sonho,Leite integral,SIMULACAO
+PRD046,PRD005,0.08,kg,Sonho,Fermento biológico,SIMULACAO
+PRD047,PRD001,2.0,kg,Coxinha,Farinha de trigo,SIMULACAO
+PRD047,PRD009,10.0,unidade,Coxinha,Ovos,SIMULACAO
+PRD047,PRD034,2.0,kg,Coxinha,Batata,SIMULACAO
+PRD047,PRD035,0.5,kg,Coxinha,Cebola,SIMULACAO
+PRD048,PRD001,2.0,kg,Esfiha,Farinha de trigo,SIMULACAO
+PRD048,PRD012,1.0,kg,Esfiha,Queijo mussarela,SIMULACAO
+PRD048,PRD013,1.0,kg,Esfiha,Presunto,SIMULACAO
+PRD048,PRD009,10.0,unidade,Esfiha,Ovos,SIMULACAO
+PRD049,PRD001,2.0,kg,Enroladinho,Farinha de trigo,SIMULACAO
+PRD049,PRD012,0.8,kg,Enroladinho,Queijo mussarela,SIMULACAO
+PRD049,PRD013,0.8,kg,Enroladinho,Presunto,SIMULACAO
+PRD049,PRD005,0.05,kg,Enroladinho,Fermento biológico,SIMULACAO
+PRD050,PRD001,2.0,kg,Croissant,Farinha de trigo,SIMULACAO
+PRD050,PRD010,0.8,kg,Croissant,Manteiga,SIMULACAO
+PRD050,PRD009,10.0,unidade,Croissant,Ovos,SIMULACAO

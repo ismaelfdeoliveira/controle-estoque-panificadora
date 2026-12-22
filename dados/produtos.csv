@@ -1,0 +1,51 @@
+codigo,produto,categoria,unidade,estoque_inicial,estoque_minimo,custo_unitario,origem_dados,tipo_item,preco_venda
+PRD001,Farinha de trigo,Farinhas,kg,120,30,5.8,SIMULACAO,INSUMO,0.0
+PRD002,Farinha integral,Farinhas,kg,40,10,7.5,SIMULACAO,INSUMO,0.0
+PRD003,Açúcar refinado,Açúcares,kg,60,15,4.8,SIMULACAO,INSUMO,0.0
+PRD004,Açúcar cristal,Açúcares,kg,40,10,4.5,SIMULACAO,INSUMO,0.0
+PRD005,Fermento biológico,Fermentos,kg,15,4,28.0,SIMULACAO,INSUMO,0.0
+PRD006,Fermento químico,Fermentos,kg,10,3,22.0,SIMULACAO,INSUMO,0.0
+PRD007,Leite integral,Laticínios,L,80,20,5.5,SIMULACAO,INSUMO,0.0
+PRD008,Leite em pó,Laticínios,kg,15,4,32.0,SIMULACAO,INSUMO,0.0
+PRD009,Ovos,Laticínios,unidade,300,80,0.85,SIMULACAO,INSUMO,0.0
+PRD010,Manteiga,Laticínios,kg,35,10,38.0,SIMULACAO,INSUMO,0.0
+PRD011,Margarina,Laticínios,kg,40,10,12.0,SIMULACAO,INSUMO,0.0
+PRD012,Queijo mussarela,Frios,kg,30,8,38.0,SIMULACAO,INSUMO,0.0
+PRD013,Presunto,Frios,kg,25,7,29.0,SIMULACAO,INSUMO,0.0
+PRD014,Requeijão,Laticínios,kg,15,4,26.0,SIMULACAO,INSUMO,0.0
+PRD015,Creme de leite,Laticínios,unidade,40,12,4.5,SIMULACAO,INSUMO,0.0
+PRD016,Leite condensado,Laticínios,unidade,35,10,6.5,SIMULACAO,INSUMO,0.0
+PRD017,Chocolate em pó,Confeitaria,kg,25,7,24.0,SIMULACAO,INSUMO,0.0
+PRD018,Chocolate meio amargo,Confeitaria,kg,15,4,35.0,SIMULACAO,INSUMO,0.0
+PRD019,Coco ralado,Confeitaria,kg,12,3,28.0,SIMULACAO,INSUMO,0.0
+PRD020,Granulado,Confeitaria,kg,10,3,25.0,SIMULACAO,INSUMO,0.0
+PRD021,Doce de leite,Confeitaria,kg,20,5,19.0,SIMULACAO,INSUMO,0.0
+PRD022,Goiabada,Confeitaria,kg,20,5,14.0,SIMULACAO,INSUMO,0.0
+PRD023,Amido de milho,Ingredientes,kg,15,4,9.0,SIMULACAO,INSUMO,0.0
+PRD024,Sal refinado,Ingredientes,kg,20,5,2.5,SIMULACAO,INSUMO,0.0
+PRD025,Óleo vegetal,Ingredientes,L,50,12,7.0,SIMULACAO,INSUMO,0.0
+PRD026,Azeite,Ingredientes,L,8,2,35.0,SIMULACAO,INSUMO,0.0
+PRD027,Canela em pó,Temperos,kg,3,1,45.0,SIMULACAO,INSUMO,0.0
+PRD028,Orégano,Temperos,kg,3,1,32.0,SIMULACAO,INSUMO,0.0
+PRD029,Essência de baunilha,Confeitaria,L,5,1,18.0,SIMULACAO,INSUMO,0.0
+PRD030,Mel,Confeitaria,kg,8,2,28.0,SIMULACAO,INSUMO,0.0
+PRD031,Polvilho doce,Farinhas,kg,20,5,8.0,SIMULACAO,INSUMO,0.0
+PRD032,Fubá,Farinhas,kg,20,5,5.0,SIMULACAO,INSUMO,0.0
+PRD033,Aveia,Farinhas,kg,12,3,11.0,SIMULACAO,INSUMO,0.0
+PRD034,Batata,Ingredientes,kg,25,7,6.0,SIMULACAO,INSUMO,0.0
+PRD035,Cebola,Ingredientes,kg,15,4,5.0,SIMULACAO,INSUMO,0.0
+PRD036,Embalagem para pão,Embalagens,unidade,500,100,0.18,SIMULACAO,INSUMO,0.0
+PRD037,Caixa para bolo,Embalagens,unidade,150,40,2.2,SIMULACAO,INSUMO,0.0
+PRD038,Saco de papel,Embalagens,unidade,400,100,0.12,SIMULACAO,INSUMO,0.0
+PRD039,Guardanapos,Embalagens,pacote,50,12,4.0,SIMULACAO,INSUMO,0.0
+PRD040,Copos descartáveis,Embalagens,pacote,40,10,6.0,SIMULACAO,INSUMO,0.0
+PRD041,Pão francês,Padaria,unidade,300,80,0.3916,SIMULACAO,PRODUTO PARA VENDA,0.8
+PRD042,Pão de queijo,Padaria,unidade,120,30,1.884,SIMULACAO,PRODUTO PARA VENDA,3.5
+PRD043,Pão de forma,Padaria,unidade,30,8,5.4,SIMULACAO,PRODUTO PARA VENDA,10.0
+PRD044,Bolo de chocolate,Confeitaria,fatia,60,15,1.4063,SIMULACAO,PRODUTO PARA VENDA,7.5
+PRD045,Bolo de cenoura,Confeitaria,fatia,60,15,0.9778,SIMULACAO,PRODUTO PARA VENDA,6.5
+PRD046,Sonho,Padaria,unidade,50,12,0.616,SIMULACAO,PRODUTO PARA VENDA,4.5
+PRD047,Coxinha,Salgados,unidade,100,25,0.865,SIMULACAO,PRODUTO PARA VENDA,6.5
+PRD048,Esfiha,Salgados,unidade,80,20,2.9033,SIMULACAO,PRODUTO PARA VENDA,6.0
+PRD049,Enroladinho,Salgados,unidade,80,20,2.22,SIMULACAO,PRODUTO PARA VENDA,5.5
+PRD050,Croissant,Padaria,unidade,40,10,2.525,SIMULACAO,PRODUTO PARA VENDA,7.5

@@ -1,0 +1,23 @@
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Backups e temporários
+*_backup*
+*.bak
+*.save
+*~
+
+# Configurações locais
+.streamlit/secrets.toml
+.env
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
