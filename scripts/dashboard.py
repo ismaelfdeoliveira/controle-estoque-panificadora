@@ -120,8 +120,8 @@ st.divider()
 # EVOLUCAO MENSAL DAS VENDAS
 st.subheader("Evolução mensal do faturamento")
 
-vendas_mes = mov_filtrados[
-    mov_filtrados["tipo_movimento"] == "VENDA"
+vendas_mes = movimentos[
+    movimentos["tipo_movimento"] == "VENDA"
 ].copy()
 
 if not vendas_mes.empty:
